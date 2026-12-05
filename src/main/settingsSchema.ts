@@ -2,6 +2,8 @@ import type { JSONSchema } from 'electron-conf/main';
 
 interface ISettings {
   lang?: string;
+  theme?: string;
+  proxy?: string;
 };
 
 export const schema: JSONSchema<ISettings> = {
