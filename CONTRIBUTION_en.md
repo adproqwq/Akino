@@ -38,7 +38,7 @@ You can contribute in any of the following ways:
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) 22 or later (an LTS release is recommended).
-- [pnpm](https://pnpm.io/) 11 or later (the project pins pnpm 11.24.0 via the `packageManager` field).
+- [pnpm](https://pnpm.io/) 11 or later.
 - A Git client.
 - Packaging verification: building a macOS installer requires macOS; Windows and Linux installers require the corresponding platform or an environment supported by Electron Builder's cross-build.
 

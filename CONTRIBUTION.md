@@ -38,7 +38,7 @@
 ## 环境要求
 
 - [Node.js](https://nodejs.org/) 22 或更高版本（建议 LTS）。
-- [pnpm](https://pnpm.io/) 11 或更高版本（项目通过 `packageManager` 字段锁定为 pnpm 11.24.0）。
+- [pnpm](https://pnpm.io/) 11 或更高版本。
 - Git 客户端。
 - 打包验证：构建 macOS 安装包需要在 macOS 上进行；Windows、Linux 安装包需要对应平台或 Electron Builder 支持的交叉构建环境。
 
