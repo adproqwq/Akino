@@ -1,0 +1,15 @@
+{
+	"mcpServers": {
+		"mdui": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@mdui/mcp"
+			],
+			"tools": [
+				"*"
+			]
+		}
+	}
+}
