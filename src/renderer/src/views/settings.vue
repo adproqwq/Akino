@@ -113,7 +113,7 @@ const setProxy = async (event: MouseEvent) => {
         rounded
       >
         {{ $t('settings.others.about') }}
-        <span slot="description">1.0.0</span>
+        <span slot="description">1.0.1</span>
       </mdui-list-item>
     </mdui-list>
   </div>

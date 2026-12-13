@@ -1,6 +1,6 @@
 {
   "name": "akino",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A third-party Akinator app designed with Material You",
   "license": "MIT",
   "main": "./out/main/index.js",
