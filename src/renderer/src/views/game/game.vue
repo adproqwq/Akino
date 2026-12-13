@@ -10,7 +10,7 @@ const { t } = useI18n();
 const router = useRouter();
 
 const question = ref('');
-const step = ref<number>();
+const step = ref<number>(0);
 const isWon = ref(false);
 const winResult = ref<WinResult>();
 const options = [
@@ -23,7 +23,9 @@ const options = [
 
 const updateInfos = (result: AnswerResult) => {
   question.value = result.question;
-  step.value = result.step + 1; // step starts from 0
+  // use self-maintained step instead of step value in the result
+  // because the latter is unreliable and opaque
+  step.value ++;
 };
 
 const onAnswer = async (event: SegmentedButtonGroupEventMap['change']) => {
@@ -39,7 +41,6 @@ const onAnswer = async (event: SegmentedButtonGroupEventMap['change']) => {
     });
 
     const result = await akino.answer(index);
-    console.log(result);
 
     if(result.ko){
       snackbar({
@@ -65,10 +66,18 @@ const onWonYes = () => {
 
 const onWonNo = async () => {
   isWon.value = false;
+  snackbar({
+    message: t('game.game.won.tips'),
+    placement: 'top',
+  });
   const infos = await akino.gameContinue();
   updateInfos(infos);
 };
 
+snackbar({
+  message: t('game.game.first'),
+  placement: 'top',
+});
 const first = await akino.getFirstQuestion();
 updateInfos(first);
 </script>

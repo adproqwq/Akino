@@ -50,12 +50,14 @@
         "probably": "Probably",
         "probablyNot": "Probably not"
       },
+      "first": "Getting question now...Please wait for a moment.",
       "tips": "Answer is submitted...Please wait for a moment.",
       "ko": "Akinator couldn't guess.",
       "won": {
         "name": "I guess {name}.",
         "yes": "Yes",
-        "no": "No"
+        "no": "No",
+        "tips": "Getting new question now...Please wait for a moment."
       }
     }
   }
