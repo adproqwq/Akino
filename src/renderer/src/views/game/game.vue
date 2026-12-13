@@ -4,7 +4,7 @@ import { useI18n } from 'vue-i18n';
 import { useRouter } from 'vue-router';
 import { type SegmentedButtonGroupEventMap, type SegmentedButtonGroup, snackbar } from 'mdui';
 import type { WinResult, AnswerResult, Answers } from 'akinator-client';
-import WonDialog from '@renderer/components/WonDialog.vue';
+import WonDialog from '../../components/WonDialog.vue';
 
 const { t } = useI18n();
 const router = useRouter();

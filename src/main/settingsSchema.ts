@@ -18,7 +18,7 @@ export const schema: JSONSchema<ISettings> = {
       nullable: true,
     },
     proxy: {
-      "type": 'string',
+      type: 'string',
       nullable: true,
     },
   },
